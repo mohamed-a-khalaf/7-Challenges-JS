@@ -29,9 +29,10 @@
         avg = console.log(calculateAverage(5,10,15))
 
 
-        const convertToHours = function(hours){
-            converted = hours/60 
-            return converted + ' hours'
+        const convertToHours = function(minutes){
+            hoursPortion = Math.floor(minutes/60) 
+            minutesPortion = minutes%60
+            return hoursPortion + 'h and ' + minutesPortion + ' minutes'
         }
 
         time = console.log(convertToHours(150))
