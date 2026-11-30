@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+        `use strict`
+        const calculateDiscount = function(price){
+            return price*0.9
+        }
+
+        mobile = console.log(calculateDiscount(10000))
+
+
+        const calculateTax = function(price){
+            return price*1.14
+        }
+
+        withTax = console.log(calculateTax(1000))
+
+        const calculateAverage = function(a,b,c){
+            return (a+b+c)/3
+        }
+
+        avg = console.log(calculateAverage(5,10,15))
+
+
+        const convertToHours = function(hours){
+            converted = hours/60 
+            return converted + ' hours'
+        }
+
+        time = console.log(convertToHours(150))
+
+        const calculateSalary = function(basicSalary){
+            bonus = basicSalary*0.15
+            deductions = basicSalary * 0.05
+            return basicSalary + bonus - deductions
+        }
+
+        paycheck = console.log(calculateSalary(10000))
+
+        const calculatePerimeter = function(l,w){
+            return (l+w)*2
+        }
+
+        perimeter = console.log(calculatePerimeter(10,5))
+
+        const formatFullName = function(first, last){
+            firstTrimmed = first.trim()
+            lastTrimmed = last.trim()
+            return firstTrimmed.toUpperCase() + " " + lastTrimmed.toUpperCase()
+        }
+
+        person = console.log(formatFullName("  john  ", "  doe  "))
+
+        
+        const convertTemperature = function(celcius){
+            return celcius*(9/5) + 32 + "F"
+        }
+
+        temperature = console.log(convertTemperature(25))
+
+        const generateProductCode = function(productName, productID){
+            trimmed = productName.trim()
+            dashed = trimmed.replaceAll(" ", "-")
+            upperCase = dashed.toUpperCase()
+            return upperCase + "-" + productID
+        }
+
+        product = console.log(generateProductCode("  gaming mouse  ", 105))
+    </script>
+    
+</body>
+</html>
